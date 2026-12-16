@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.4.0"
+  version: "0.5.0"
 
 package:
   name: confingy
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/c/confingy/confingy-${{ version }}.tar.gz
-  sha256: d180f5b91302614251e755e911867f37075ba3fc675a8ea40ddc9b35d9f8c492
+  sha256: d8e66e5eb3b19a648ae09c25e0f77256280a08caf1f77a4e261062331ebf6847
 
 build:
   number: 0
